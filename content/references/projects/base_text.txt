@@ -1,0 +1,286 @@
+<div data-v-0d8f5e75="" class="ibox-content p-career-list"><div data-v-0d8f5e75="" class="m-b"><!----><!----><!----><div data-v-0d8f5e75="" class="text-right"><div data-v-0d8f5e75="" type="button" class="p-career-list__sort-button">並べ替え・削除</div></div></div><!----><div data-v-0d8f5e75="" class="p-resume-sp-menu__careers-contents p-career-list__item"><div data-v-0d8f5e75="" class="p-career-list__inner u-ai-center"><div data-v-0d8f5e75="" class="p-career-list__name-wrap"><h3 data-v-0d8f5e75="" class="p-career-list__name">【個人受託開発】個別指導塾内システムの営業/設計/開発/保守運用</h3><span data-v-0d8f5e75="" class="text-muted">2024</span><span data-v-0d8f5e75="" class="text-muted">年/</span><span data-v-0d8f5e75="" class="text-muted">3ヶ月以内</span></div><div data-v-0d8f5e75="" class="p-career-list__operation-button u-ai-center"><a data-v-0d8f5e75="" class="p-career-list__edit-button"><i data-v-0d8f5e75="" class="fa fa-pencil"></i></a><div data-v-0d8f5e75="" class="p-career-list__expand"><!----><div data-v-0d8f5e75="" class="js-show-less"><i data-v-0d8f5e75="" class="fa-regular fa-chevron-up"></i></div></div></div></div><div data-v-0d8f5e75="" class="ibox-content-box m-n"><div data-v-0d8f5e75="" class="row m-t ibox-content-info-background m-t-xs" style=""><div data-v-0d8f5e75="" class="col-lg-12 col-md-12"><div data-v-0d8f5e75="" class="u-font-sm text-muted u-f u-ai-center"><i data-v-0d8f5e75="" class="fa fa-building m-r-xxs"></i><span data-v-0d8f5e75="">企業のみに公開</span></div></div><div data-v-0d8f5e75="" class="col-lg-3 col-md-3 m-b"><span data-v-0d8f5e75="">プロジェクトカテゴリ</span></div><div data-v-0d8f5e75="" class="col-lg-9 col-md-9 m-b"><div data-v-0d8f5e75="" class="ibox-content-taglist"><li data-v-0d8f5e75="" class="c-tag c-tag--s c-tag--border-gray3"><span data-v-0d8f5e75="">webサービス / 受託開発</span></li></div></div></div></div><div data-v-0d8f5e75="" class="ibox-content-info-background" style=""><div data-v-0d8f5e75="" class="row"><div data-v-0d8f5e75="" class="col-lg-12 col-md-12"><div data-v-0d8f5e75="" class="u-font-sm text-muted u-f u-ai-center"><i data-v-0d8f5e75="" class="fa fa-globe-asia m-r-xxs"></i><span data-v-0d8f5e75="">全体公開</span></div></div><div data-v-0d8f5e75="" class="col-lg-3 col-md-3 m-b">担当工程</div><div data-v-0d8f5e75="" class="col-lg-9 col-md-9 m-b"><div data-v-0d8f5e75="" class="ibox-content-taglist"><li data-v-0d8f5e75="" class="c-tag c-tag--s c-tag--border-gray3">企画</li><li data-v-0d8f5e75="" class="c-tag c-tag--s c-tag--border-gray3">要件定義</li><li data-v-0d8f5e75="" class="c-tag c-tag--s c-tag--border-gray3">設計</li><li data-v-0d8f5e75="" class="c-tag c-tag--s c-tag--border-gray3">コーディング</li><li data-v-0d8f5e75="" class="c-tag c-tag--s c-tag--border-gray3">テスト</li><li data-v-0d8f5e75="" class="c-tag c-tag--s c-tag--border-gray3">運用/保守</li></div></div></div><div data-v-0d8f5e75="" class="row"><div data-v-0d8f5e75="" class="col-lg-12 col-md-12"><div data-v-0d8f5e75="" class="u-font-sm text-muted u-f u-ai-center"><i data-v-0d8f5e75="" class="fa fa-globe-asia m-r-xxs"></i><span data-v-0d8f5e75="">全体公開</span></div></div><div data-v-0d8f5e75="" class="col-lg-3 col-md-3 m-b">経験した職種・役割</div><div data-v-0d8f5e75="" class="col-lg-9 col-md-9 m-b"><div data-v-0d8f5e75="" class="ibox-content-taglist"><li data-v-0d8f5e75="" class="c-tag c-tag--s c-tag--border-gray3">バックエンド</li><li data-v-0d8f5e75="" class="c-tag c-tag--s c-tag--border-gray3">フロントエンド</li><li data-v-0d8f5e75="" class="c-tag c-tag--s c-tag--border-gray3">インフラ</li><li data-v-0d8f5e75="" class="c-tag c-tag--s c-tag--border-gray3">UX/企画</li><li data-v-0d8f5e75="" class="c-tag c-tag--s c-tag--border-gray3">デザイン</li></div></div></div><div data-v-0d8f5e75="" class="row"><div data-v-0d8f5e75="" class="col-lg-12 col-md-12"><div data-v-0d8f5e75="" class="u-font-sm text-muted u-f u-ai-center"><i data-v-0d8f5e75="" class="fa fa-globe-asia m-r-xxs"></i><span data-v-0d8f5e75="">全体公開</span></div></div><div data-v-0d8f5e75="" class="col-lg-3 col-md-3 m-b">使用技術</div><div data-v-0d8f5e75="" class="col-lg-9 col-md-9 m-b"><div data-v-0d8f5e75="" class="ibox-content-taglist"><li data-v-0d8f5e75="" class="c-tag c-tag--s c-tag--border-gray3 c-tag--s-rounded">C#.NET</li><li data-v-0d8f5e75="" class="c-tag c-tag--s c-tag--border-gray3 c-tag--s-rounded">.NET Core</li><li data-v-0d8f5e75="" class="c-tag c-tag--s c-tag--border-gray3 c-tag--s-rounded">Docker</li><li data-v-0d8f5e75="" class="c-tag c-tag--s c-tag--border-gray3 c-tag--s-rounded">Razor</li></div></div></div></div><div data-v-0d8f5e75="" class="ibox-content-box" style=""><div data-v-0d8f5e75="" class="ibox-content-text js-content-text markdown-style"><h4>プロジェクト概要</h4><p>塾で配布する教材を指定時間に公開する共有ドライブ機能<br>個別面談前に実施する確認テストPDFの自動生成機能<br>を備えたWebアプリケーションを開発した。</p>
+<ul>
+<li><strong>プロジェクト内容</strong>: 個別指導学習塾の社内業務効率化を目的としたWebアプリケーションの開発  </li>
+<li><strong>プロジェクト規模</strong>: 約100万円</li>
+<li><strong>プロジェクトメンバー</strong>: 1人（単独で対応）  </li>
+</ul>
+<hr>
+<h4>担当内容</h4><p>個人での受託開発の営業活動から要件定義、設計、開発、テスト、運用までトータルして担当した。</p>
+<ul>
+<li><strong>営業活動(要求整理とシステム提案)</strong></li>
+<li><strong>画面デザイン</strong></li>
+<li><strong>データベース設計</strong></li>
+<li><strong>共有ドライブ機能の設計・実装</strong></li>
+<li><strong>確認テストPDF自動生成機能の設計・実装</strong></li>
+<li><strong>VPS実行環境構築</strong></li>
+</ul>
+<hr>
+<h4>使用技術</h4><ul>
+<li>C#(バックエンド)</li>
+<li>Razor(フロントエンド)</li>
+<li>ASP.NET Core MVC</li>
+<li>Entity Framework Core</li>
+<li>Ubuntu</li>
+<li>Nginx</li>
+<li>PostgreSQL</li>
+</ul>
+<hr>
+<h4>課題</h4><ol>
+<li>講師数2名、生徒20名のオンライン塾。毎週1回の面談時に勉強計画をたて、計画時に決めた範囲の教材やテストを実施していたが、教材やテストの作成・配布は手作業で行なっており、業務負担が大きくなっていた。</li>
+<li>テストは面談前に実施時間を逆算して実施していたが、配布忘れにより面談時間がズレてしまうケースなどが発生していた。</li>
+<li>次年度(25年4月)に間に合うよう開発する必要があった。</li>
+<li>小規模な塾のため予算が少なく開発するかどうか自体を悩まれていた。</li>
+</ol>
+<hr>
+<h4>解決策と成果</h4><ol>
+<li><p><strong>教材配布とテスト作成業務の全自動化</strong><br>Excelで作成していた面談シートをinputに、OpenXMLでデータ取得。教材はDB設計時に外部キー参照を持たせることで自動配布を実現した。確認テストは問題データをランダムに取得するロジックとiText7でPDF生成を行なった。<br>結果、従来の業務フローを大きく変えずに講師1人あたり月10時間ほどの工数削減が実現できた。</p>
+</li>
+<li><p><strong>閲覧可能日時制御を備えた共有ドライブ</strong><br>フォルダ、ファイルを自由にCRUDできる共有ドライブを作成。生成したテストは面談実施時間と問題演習時間から閲覧可能日時を算出させた。ASP.NET Core Identityを用いた権限管理で講師と生徒の閲覧制御を行なった。</p>
+</li>
+<li><p><strong>開発前に画面デザインレビューを3回実施</strong><br>短納期開発のため要求仕様が追加にならないよう、開発前に操作感を実感いただけるレベルでCanvaプレゼン画面デザインレビューを3回実施した。元々、テスト作成業務の自動化だけを相談されていたが、複数回にわたるレビューで教材配布自動化の重要性に気付け、開発範囲に取り込みつつ、納期通りに納品することができた。</p>
+</li>
+<li><p><strong>開発費用と人件費で費用対効果を算出</strong><br>システム導入で月6万円の削減になること、塾の規模が拡大して講師が増えれば比例して費用対効果が高まることにポイントをおいて説明した。結果、開発依頼を頂くことができた。</p>
+</li>
+</ol>
+<hr>
+<h4>工夫した点</h4><ul>
+<li>開発リソースが限られているため、DB作成・更新・削除をEntity FrameworkのMigration機能を用いて半自動的に実施した。</li>
+<li>Entity Framework CoreのORM(オブジェクトリレーショナルマッパー)技術を用いて、データ アクセスに必要なSQLを書かずに、C# LINQで操作出来るように抽象化した。</li>
+<li>問題や問題分野や教材などのマスタデータのメンテナンスが新たな業務負担になることを予見し、既存のExcelファイル読み込みでデータベースが同期するようマスタデータインポート機能も実装した。</li>
+<li>サーバーコストを抑えるため、UbuntuサーバーにNetDataとPrometheus、Garafana、AlertManagerを構築し、Slackに通知させるようにした。左記の構築はDockerで他案件の構築時にそのまま流用出来るようにyamlを作成した。</li>
+</ul>
+</div></div></div><div data-v-0d8f5e75="" class="p-resume-sp-menu__careers-contents p-career-list__item"><div data-v-0d8f5e75="" class="p-career-list__inner u-ai-center"><div data-v-0d8f5e75="" class="p-career-list__name-wrap"><h3 data-v-0d8f5e75="" class="p-career-list__name">【個人開発】薬剤師国家試験の過去問演習アプリの構築と運用</h3><span data-v-0d8f5e75="" class="text-muted">2023</span><span data-v-0d8f5e75="" class="text-muted">年/</span><span data-v-0d8f5e75="" class="text-muted">2年以上</span></div><div data-v-0d8f5e75="" class="p-career-list__operation-button u-ai-center"><a data-v-0d8f5e75="" class="p-career-list__edit-button"><i data-v-0d8f5e75="" class="fa fa-pencil"></i></a><div data-v-0d8f5e75="" class="p-career-list__expand"><!----><div data-v-0d8f5e75="" class="js-show-less"><i data-v-0d8f5e75="" class="fa-regular fa-chevron-up"></i></div></div></div></div><div data-v-0d8f5e75="" class="ibox-content-box m-n"><div data-v-0d8f5e75="" class="row m-t ibox-content-info-background m-t-xs" style=""><div data-v-0d8f5e75="" class="col-lg-12 col-md-12"><div data-v-0d8f5e75="" class="u-font-sm text-muted u-f u-ai-center"><i data-v-0d8f5e75="" class="fa fa-building m-r-xxs"></i><span data-v-0d8f5e75="">企業のみに公開</span></div></div><div data-v-0d8f5e75="" class="col-lg-3 col-md-3 m-b"><span data-v-0d8f5e75="">プロジェクトカテゴリ</span></div><div data-v-0d8f5e75="" class="col-lg-9 col-md-9 m-b"><div data-v-0d8f5e75="" class="ibox-content-taglist"><li data-v-0d8f5e75="" class="c-tag c-tag--s c-tag--border-gray3"><span data-v-0d8f5e75="">webサービス</span></li></div></div></div></div><div data-v-0d8f5e75="" class="ibox-content-info-background" style=""><div data-v-0d8f5e75="" class="row"><div data-v-0d8f5e75="" class="col-lg-12 col-md-12"><div data-v-0d8f5e75="" class="u-font-sm text-muted u-f u-ai-center"><i data-v-0d8f5e75="" class="fa fa-globe-asia m-r-xxs"></i><span data-v-0d8f5e75="">全体公開</span></div></div><div data-v-0d8f5e75="" class="col-lg-3 col-md-3 m-b">担当工程</div><div data-v-0d8f5e75="" class="col-lg-9 col-md-9 m-b"><div data-v-0d8f5e75="" class="ibox-content-taglist"><li data-v-0d8f5e75="" class="c-tag c-tag--s c-tag--border-gray3">企画</li><li data-v-0d8f5e75="" class="c-tag c-tag--s c-tag--border-gray3">要件定義</li><li data-v-0d8f5e75="" class="c-tag c-tag--s c-tag--border-gray3">設計</li><li data-v-0d8f5e75="" class="c-tag c-tag--s c-tag--border-gray3">コーディング</li><li data-v-0d8f5e75="" class="c-tag c-tag--s c-tag--border-gray3">テスト</li><li data-v-0d8f5e75="" class="c-tag c-tag--s c-tag--border-gray3">運用/保守</li></div></div></div><div data-v-0d8f5e75="" class="row"><div data-v-0d8f5e75="" class="col-lg-12 col-md-12"><div data-v-0d8f5e75="" class="u-font-sm text-muted u-f u-ai-center"><i data-v-0d8f5e75="" class="fa fa-globe-asia m-r-xxs"></i><span data-v-0d8f5e75="">全体公開</span></div></div><div data-v-0d8f5e75="" class="col-lg-3 col-md-3 m-b">経験した職種・役割</div><div data-v-0d8f5e75="" class="col-lg-9 col-md-9 m-b"><div data-v-0d8f5e75="" class="ibox-content-taglist"><li data-v-0d8f5e75="" class="c-tag c-tag--s c-tag--border-gray3">バックエンド</li><li data-v-0d8f5e75="" class="c-tag c-tag--s c-tag--border-gray3">フロントエンド</li><li data-v-0d8f5e75="" class="c-tag c-tag--s c-tag--border-gray3">インフラ</li></div></div></div><div data-v-0d8f5e75="" class="row"><div data-v-0d8f5e75="" class="col-lg-12 col-md-12"><div data-v-0d8f5e75="" class="u-font-sm text-muted u-f u-ai-center"><i data-v-0d8f5e75="" class="fa fa-globe-asia m-r-xxs"></i><span data-v-0d8f5e75="">全体公開</span></div></div><div data-v-0d8f5e75="" class="col-lg-3 col-md-3 m-b">使用技術</div><div data-v-0d8f5e75="" class="col-lg-9 col-md-9 m-b"><div data-v-0d8f5e75="" class="ibox-content-taglist"><li data-v-0d8f5e75="" class="c-tag c-tag--s c-tag--border-gray3 c-tag--s-rounded">C#.NET</li><li data-v-0d8f5e75="" class="c-tag c-tag--s c-tag--border-gray3 c-tag--s-rounded">Ubuntu</li><li data-v-0d8f5e75="" class="c-tag c-tag--s c-tag--border-gray3 c-tag--s-rounded">Nginx</li><li data-v-0d8f5e75="" class="c-tag c-tag--s c-tag--border-gray3 c-tag--s-rounded">.NET Core</li><li data-v-0d8f5e75="" class="c-tag c-tag--s c-tag--border-gray3 c-tag--s-rounded">MySQL</li><li data-v-0d8f5e75="" class="c-tag c-tag--s c-tag--border-gray3 c-tag--s-rounded">Python</li><li data-v-0d8f5e75="" class="c-tag c-tag--s c-tag--border-gray3 c-tag--s-rounded">OpenAI API</li><li data-v-0d8f5e75="" class="c-tag c-tag--s c-tag--border-gray3 c-tag--s-rounded">Razor</li></div></div></div></div><div data-v-0d8f5e75="" class="ibox-content-box" style=""><div data-v-0d8f5e75="" class="ibox-content-text js-content-text markdown-style"><h4>プロジェクト概要</h4><p>薬剤師の家族からアイデアを受け、協力して作り上げた。</p>
+<ul>
+<li>薬剤師国家試験の過去問解説の検索機能</li>
+<li>過去問一問一答演習機能</li>
+<li>成績分析機能</li>
+<li>問題演習で経験値が溜まりユーザーレベルが上がる機能</li>
+<li>コミュニティでのチャット機能</li>
+</ul>
+<p>上記の機能を備えたWebアプリケーションを開発した。<br><a rel="noopener noreferrer" target="_blank" title="サービスのURLこちら" href="https://yakuzaiseed.com/">サービスURLはこちら</a></p>
+<ul>
+<li><strong>プロジェクト内容</strong>: 薬剤師国家試験の過去問演習アプリの開発  </li>
+<li><strong>プロジェクトメンバー</strong>: 2人（開発は1人で実施。）  </li>
+</ul>
+<hr>
+<h4>担当内容</h4><p>個人で要件定義、設計、開発、テスト、運用までトータルして担当した。</p>
+<ul>
+<li><strong>アイデア企画整理</strong></li>
+<li><strong>システム要件整理</strong></li>
+<li><strong>画面デザイン</strong></li>
+<li><strong>データベース設計</strong></li>
+<li><strong>ユースケース/データフロー/ER/IPO図作成</strong></li>
+<li><strong>セッション管理</strong></li>
+<li><strong>VPS実行環境構築</strong></li>
+<li><strong>SEO</strong></li>
+</ul>
+<hr>
+<h4>使用技術</h4><ul>
+<li>C#(バックエンド)</li>
+<li>Razor(フロントエンド)</li>
+<li>ASP.NET Core MVC</li>
+<li>Entity Framework Core</li>
+<li>SignalR</li>
+<li>Ubuntu</li>
+<li>Nginx</li>
+<li>MySQL</li>
+</ul>
+<ul>
+<li>Python</li>
+<li>OpenAI API</li>
+<li>Gemini API</li>
+</ul>
+<hr>
+<h4>課題</h4><h5>【初期開発時】</h5><ol>
+<li>無料で使える薬剤師国家試験の過去問アプリがなかった。</li>
+<li>過去問PDFはあったが、過去問データベースがなかった。</li>
+<li>電車移動などの隙間時間利用を想定していたため、過去問演習を途中で止めても再開できるようにしなければならなかった。 </li>
+<li>他アプリにユーザーが離脱しないよう差別化が必要だった。</li>
+</ol>
+<h5>【運用時】</h5><ol>
+<li>リリースから2ヶ月程度でユーザー数が伸び悩んだ。</li>
+<li>毎年試験が実施されるため、問題や解説データの更新メンテナンスが必須だった。</li>
+</ol>
+<hr>
+<h4>解決策と成果</h4><h5>【初期開発時】</h5><ol>
+<li><p><strong>無料サービスとしてローンチ。広告モデルでのマネタイズ</strong><br>サービスのビジネスモデルに広告モデルを採用した。薬剤師国家試験の受験者数は毎年14000人前後。全受験者の10%のユーザー獲得を目標に、ユーザー数が増えるまではGoogle Adsenseを活用して完全無料でサービスを提供した。結果、無料のため口コミが広まり、サービス開始初月で約30人のユーザー登録があった。</p>
+</li>
+<li><p><strong>過去問PDFをOCRして過去問データベースを作成</strong><br>IronOCRで過去問PDFを文字認識→テキストデータに変換しCSVで返すツールを作成。化学構造やグラフなどを除いた、過去問データ化の効率を大幅に向上させた。</p>
+</li>
+<li><p><strong>セッションとCookieを用いた演習記録</strong><br>セッションには過去問演習中のサイズの大きい問題リストデータを保存、Cookieは過去問の問題IDや出題時の設定などサイズの小さいデータを保存することでスマホやタブレットのような処理能力の低い端末でも問題演習再開が行える仕組みを実現した。</p>
+</li>
+<li><p><strong>成績分析機能と経験値機能</strong><br>他アプリの機能を調査する中で、演習結果を分析して振り返ることでリピート率が向上するのではと考えた。また、1問正解すると50Exp溜まり、レベルが上がると成長した植物の画像が見られる機能も考案し、離脱しない仕組みを実現した。結果、現在の利用ユーザーの半分はリピートユーザーとなっている。(サービス開始からの2025年3月現在の合計ユーザー数は718人に達した。)</p>
+</li>
+</ol>
+<h5>【運用時】</h5><ol>
+<li><p><strong>ブログを作成してSEOで継続的な流入を構築</strong><br>ブログ記事データを保存するテーブルを追加し、OGP設定をしたブログ表示画面を実装した。キーワード選定を行ない、利用に最も繋がると推測できる「薬剤師国家試験 アプリ」でブログを作成。結果、当該ブログで検索順位1位を獲得し、1日2～3人のユーザー登録を獲得出来るようになった。</p>
+</li>
+<li><p><strong>生成AIを活用した過去問解説のベーステキストを生成</strong><br>初期開発の過去問データベースから取得した問題と解答データに独自のプロンプトを加えて、OpenAIとGeminiのAPIでテキスト生成させ、CSVで返すツールをPythonで作成した。結果、化学式やグラフ問題を除いた過去問解説の作成効率を大幅に向上させた。</p>
+</li>
+</ol>
+<hr>
+<h4>工夫した点</h4><ul>
+<li>本アプリはC# ASP.NET Core MVCで開発したが、アプリを運用するにあたって国家試験10年分×345問のページをチェックする必要がありエラーページチェックツールも作成した。PythonのBeautiful SoupでHTMLを解析し、独自のエラーロジックを実装した。</li>
+<li>Entityframework CoreのORM(オブジェクトリレーショナルマッパー)技術を用いて、データ アクセスに必要なSQLを書かずに、C# LINQで操作出来るように抽象化した。</li>
+<li>アプリの運用コストを抑えるため、ConohaVPSのメモリ1GBプランにPrometheusとGarafanaでサーバーモニタリング環境を構築してサービス人数に応じてVPSサーバのコスト管理を行なった。</li>
+</ul>
+</div></div></div><div data-v-0d8f5e75="" class="p-resume-sp-menu__careers-contents p-career-list__item"><div data-v-0d8f5e75="" class="p-career-list__inner u-ai-center"><div data-v-0d8f5e75="" class="p-career-list__name-wrap"><h3 data-v-0d8f5e75="" class="p-career-list__name">【個人受託開発】ブランドリセールWebアプリの営業/設計/開発/保守運用</h3><span data-v-0d8f5e75="" class="text-muted">2025</span><span data-v-0d8f5e75="" class="text-muted">年/</span><span data-v-0d8f5e75="" class="text-muted">半年以内</span></div><div data-v-0d8f5e75="" class="p-career-list__operation-button u-ai-center"><a data-v-0d8f5e75="" class="p-career-list__edit-button"><i data-v-0d8f5e75="" class="fa fa-pencil"></i></a><div data-v-0d8f5e75="" class="p-career-list__expand"><!----><div data-v-0d8f5e75="" class="js-show-less"><i data-v-0d8f5e75="" class="fa-regular fa-chevron-up"></i></div></div></div></div><div data-v-0d8f5e75="" class="ibox-content-box m-n"><div data-v-0d8f5e75="" class="row m-t ibox-content-info-background m-t-xs" style=""><div data-v-0d8f5e75="" class="col-lg-12 col-md-12"><div data-v-0d8f5e75="" class="u-font-sm text-muted u-f u-ai-center"><i data-v-0d8f5e75="" class="fa fa-building m-r-xxs"></i><span data-v-0d8f5e75="">企業のみに公開</span></div></div><div data-v-0d8f5e75="" class="col-lg-3 col-md-3 m-b"><span data-v-0d8f5e75="">プロジェクトカテゴリ</span></div><div data-v-0d8f5e75="" class="col-lg-9 col-md-9 m-b"><div data-v-0d8f5e75="" class="ibox-content-taglist"><li data-v-0d8f5e75="" class="c-tag c-tag--s c-tag--border-gray3"><span data-v-0d8f5e75="">webサービス / 業務システム</span></li></div></div></div></div><div data-v-0d8f5e75="" class="ibox-content-info-background" style=""><div data-v-0d8f5e75="" class="row"><div data-v-0d8f5e75="" class="col-lg-12 col-md-12"><div data-v-0d8f5e75="" class="u-font-sm text-muted u-f u-ai-center"><i data-v-0d8f5e75="" class="fa fa-globe-asia m-r-xxs"></i><span data-v-0d8f5e75="">全体公開</span></div></div><div data-v-0d8f5e75="" class="col-lg-3 col-md-3 m-b">担当工程</div><div data-v-0d8f5e75="" class="col-lg-9 col-md-9 m-b"><div data-v-0d8f5e75="" class="ibox-content-taglist"><li data-v-0d8f5e75="" class="c-tag c-tag--s c-tag--border-gray3">要件定義</li><li data-v-0d8f5e75="" class="c-tag c-tag--s c-tag--border-gray3">設計</li><li data-v-0d8f5e75="" class="c-tag c-tag--s c-tag--border-gray3">コーディング</li><li data-v-0d8f5e75="" class="c-tag c-tag--s c-tag--border-gray3">テスト</li><li data-v-0d8f5e75="" class="c-tag c-tag--s c-tag--border-gray3">運用/保守</li></div></div></div><div data-v-0d8f5e75="" class="row"><div data-v-0d8f5e75="" class="col-lg-12 col-md-12"><div data-v-0d8f5e75="" class="u-font-sm text-muted u-f u-ai-center"><i data-v-0d8f5e75="" class="fa fa-globe-asia m-r-xxs"></i><span data-v-0d8f5e75="">全体公開</span></div></div><div data-v-0d8f5e75="" class="col-lg-3 col-md-3 m-b">経験した職種・役割</div><div data-v-0d8f5e75="" class="col-lg-9 col-md-9 m-b"><div data-v-0d8f5e75="" class="ibox-content-taglist"><li data-v-0d8f5e75="" class="c-tag c-tag--s c-tag--border-gray3">バックエンド</li><li data-v-0d8f5e75="" class="c-tag c-tag--s c-tag--border-gray3">インフラ</li></div></div></div><div data-v-0d8f5e75="" class="row"><div data-v-0d8f5e75="" class="col-lg-12 col-md-12"><div data-v-0d8f5e75="" class="u-font-sm text-muted u-f u-ai-center"><i data-v-0d8f5e75="" class="fa fa-globe-asia m-r-xxs"></i><span data-v-0d8f5e75="">全体公開</span></div></div><div data-v-0d8f5e75="" class="col-lg-3 col-md-3 m-b">使用技術</div><div data-v-0d8f5e75="" class="col-lg-9 col-md-9 m-b"><div data-v-0d8f5e75="" class="ibox-content-taglist"><li data-v-0d8f5e75="" class="c-tag c-tag--s c-tag--border-gray3 c-tag--s-rounded">C#</li><li data-v-0d8f5e75="" class="c-tag c-tag--s c-tag--border-gray3 c-tag--s-rounded">ASP.NET Core</li><li data-v-0d8f5e75="" class="c-tag c-tag--s c-tag--border-gray3 c-tag--s-rounded">JavaScript</li><li data-v-0d8f5e75="" class="c-tag c-tag--s c-tag--border-gray3 c-tag--s-rounded">MySQL</li><li data-v-0d8f5e75="" class="c-tag c-tag--s c-tag--border-gray3 c-tag--s-rounded">Docker</li></div></div></div></div><div data-v-0d8f5e75="" class="ibox-content-box" style=""><div data-v-0d8f5e75="" class="ibox-content-text js-content-text markdown-style"><h3>記載途中の未完成項目です。</h3><h4>プロジェクト概要</h4><p>ECサイト構築、運用代行を行なっている会社から海外で普及しつつあるブランド主導のブランドリセールを実現するためのシステムを作りたいと相談を受けた。<br>※ブランドリセールとは...ブランド自身がブランド品を再販すること。ユーザー同士の取引プラットフォームを提供するピアトゥーピア、ユーザーの中古品を買い取って再販するトレードインがある。</p>
+<ul>
+<li><strong>プロジェクト内容</strong>: 記載中</li>
+<li><strong>プロジェクト規模</strong>: 記載中</li>
+<li><strong>プロジェクトメンバー</strong>: 記載中</li>
+</ul>
+<hr>
+<h4>担当内容</h4><h4>記載中</h4><h4>使用技術</h4><h4>記載中</h4><h4>課題</h4><h4>記載中</h4><h4>解決策と成果</h4><h4>記載中</h4><h4>工夫した点</h4><p>記載中</p>
+</div></div></div><div data-v-0d8f5e75="" class="p-resume-sp-menu__careers-contents p-career-list__item"><div data-v-0d8f5e75="" class="p-career-list__inner u-ai-center"><div data-v-0d8f5e75="" class="p-career-list__name-wrap"><h3 data-v-0d8f5e75="" class="p-career-list__name">【保守運用】大手住宅メーカー営業支援システムの保守・運用</h3><span data-v-0d8f5e75="" class="text-muted">2021</span><span data-v-0d8f5e75="" class="text-muted">年/</span><span data-v-0d8f5e75="" class="text-muted">2年以上</span></div><div data-v-0d8f5e75="" class="p-career-list__operation-button u-ai-center"><a data-v-0d8f5e75="" class="p-career-list__edit-button"><i data-v-0d8f5e75="" class="fa fa-pencil"></i></a><div data-v-0d8f5e75="" class="p-career-list__expand"><!----><div data-v-0d8f5e75="" class="js-show-less"><i data-v-0d8f5e75="" class="fa-regular fa-chevron-up"></i></div></div></div></div><div data-v-0d8f5e75="" class="ibox-content-box m-n"><div data-v-0d8f5e75="" class="row m-t ibox-content-info-background m-t-xs" style=""><div data-v-0d8f5e75="" class="col-lg-12 col-md-12"><div data-v-0d8f5e75="" class="u-font-sm text-muted u-f u-ai-center"><i data-v-0d8f5e75="" class="fa fa-building m-r-xxs"></i><span data-v-0d8f5e75="">企業のみに公開</span></div></div><div data-v-0d8f5e75="" class="col-lg-3 col-md-3 m-b"><span data-v-0d8f5e75="">プロジェクトカテゴリ</span></div><div data-v-0d8f5e75="" class="col-lg-9 col-md-9 m-b"><div data-v-0d8f5e75="" class="ibox-content-taglist"><li data-v-0d8f5e75="" class="c-tag c-tag--s c-tag--border-gray3"><span data-v-0d8f5e75="">業務システム / 受託開発</span></li></div></div></div></div><div data-v-0d8f5e75="" class="ibox-content-info-background" style=""><div data-v-0d8f5e75="" class="row"><div data-v-0d8f5e75="" class="col-lg-12 col-md-12"><div data-v-0d8f5e75="" class="u-font-sm text-muted u-f u-ai-center"><i data-v-0d8f5e75="" class="fa fa-globe-asia m-r-xxs"></i><span data-v-0d8f5e75="">全体公開</span></div></div><div data-v-0d8f5e75="" class="col-lg-3 col-md-3 m-b">担当工程</div><div data-v-0d8f5e75="" class="col-lg-9 col-md-9 m-b"><div data-v-0d8f5e75="" class="ibox-content-taglist"><li data-v-0d8f5e75="" class="c-tag c-tag--s c-tag--border-gray3">要件定義</li><li data-v-0d8f5e75="" class="c-tag c-tag--s c-tag--border-gray3">設計</li><li data-v-0d8f5e75="" class="c-tag c-tag--s c-tag--border-gray3">コーディング</li><li data-v-0d8f5e75="" class="c-tag c-tag--s c-tag--border-gray3">テスト</li><li data-v-0d8f5e75="" class="c-tag c-tag--s c-tag--border-gray3">運用/保守</li></div></div></div><div data-v-0d8f5e75="" class="row"><div data-v-0d8f5e75="" class="col-lg-12 col-md-12"><div data-v-0d8f5e75="" class="u-font-sm text-muted u-f u-ai-center"><i data-v-0d8f5e75="" class="fa fa-globe-asia m-r-xxs"></i><span data-v-0d8f5e75="">全体公開</span></div></div><div data-v-0d8f5e75="" class="col-lg-3 col-md-3 m-b">経験した職種・役割</div><div data-v-0d8f5e75="" class="col-lg-9 col-md-9 m-b"><div data-v-0d8f5e75="" class="ibox-content-taglist"><li data-v-0d8f5e75="" class="c-tag c-tag--s c-tag--border-gray3">バックエンド</li><li data-v-0d8f5e75="" class="c-tag c-tag--s c-tag--border-gray3">デザイン</li></div></div></div><div data-v-0d8f5e75="" class="row"><div data-v-0d8f5e75="" class="col-lg-12 col-md-12"><div data-v-0d8f5e75="" class="u-font-sm text-muted u-f u-ai-center"><i data-v-0d8f5e75="" class="fa fa-globe-asia m-r-xxs"></i><span data-v-0d8f5e75="">全体公開</span></div></div><div data-v-0d8f5e75="" class="col-lg-3 col-md-3 m-b">使用技術</div><div data-v-0d8f5e75="" class="col-lg-9 col-md-9 m-b"><div data-v-0d8f5e75="" class="ibox-content-taglist"><li data-v-0d8f5e75="" class="c-tag c-tag--s c-tag--border-gray3 c-tag--s-rounded">C#</li><li data-v-0d8f5e75="" class="c-tag c-tag--s c-tag--border-gray3 c-tag--s-rounded">.NET Framework</li><li data-v-0d8f5e75="" class="c-tag c-tag--s c-tag--border-gray3 c-tag--s-rounded">Excel VBA</li><li data-v-0d8f5e75="" class="c-tag c-tag--s c-tag--border-gray3 c-tag--s-rounded">SQLite</li></div></div></div></div><div data-v-0d8f5e75="" class="ibox-content-box" style=""><div data-v-0d8f5e75="" class="ibox-content-text js-content-text markdown-style"><h4>プロジェクト概要</h4><p>住宅2DCADで生成された独自形式のテキストデータを解析し、住宅内で採用されている設備部材、内装部材にチェックマークを付け、カタログに近いデザインでExcelに出力するWindows系システムの保守・運用。3ヶ月に1度のペースで新バージョンをリリースする。</p>
+<ul>
+<li><strong>プロジェクト内容</strong>: 大手住宅メーカーの独自CADのサブシステムの保守・運用</li>
+<li><strong>プロジェクト規模</strong>: 約1億円/年</li>
+<li><strong>プロジェクトメンバー</strong>: 10人（社内は5人。PM1名、エンジニア2名、テスター2名）</li>
+</ul>
+<hr>
+<h4>担当内容</h4><ul>
+<li>新規部材追加、既存仕様変更の影響範囲分析、全体スケジュール作成</li>
+<li>出力Excelのデザイン変更、出力条件ロジックの設計と実装</li>
+<li>DBメンテナンス</li>
+<li>InstallShieldを用いたインストーラー作成</li>
+<li>チームメンバーの教育</li>
+<li>業務フロー改善</li>
+</ul>
+<p>上記を3年間、担当した。</p>
+<hr>
+<h4>使用技術</h4><ul>
+<li>C#</li>
+<li>.NET Framework</li>
+<li>OfficeCOM</li>
+<li>Excel VBA</li>
+<li>InstallShield</li>
+<li>SQLite</li>
+</ul>
+<hr>
+<h4>＃1 恒常保守対応</h4><p><strong>【概要】</strong><br>毎リリースごとに以下の業務を担当した。</p>
+<ul>
+<li>新規部材追加、既存仕様変更の影響範囲分析、全体スケジュール作成<br>→住宅設備の追加や仕様変更がシステムのどの部分に影響するか分析し、作業全体の工数を算出。全体スケジュールを作成する業務。</li>
+<li>出力Excelのデザイン変更、出力条件ロジックの設計と実装<br>→住宅カタログを参考にExcelのデザイン編集、Excel内の採用部材を示すチェックボックスにチェックを付けるための判定条件ロジックをC#で実装する業務。</li>
+<li>DBメンテナンス<br>→属性情報やExcelの画像、セル情報を保持したデータベースのメンテナンス業務。</li>
+<li>InstallShieldを用いたインストーラー作成</li>
+</ul>
+<p><strong>【課題】</strong><br>プロジェクト参画後、半年で有識者が産休・育休のため休職になり、短期間で約半分の業務を習得しなければならなかった。</p>
+<p><strong>【解決策と成果】</strong><br>引き継ぎしてもらう際の作業説明を録画して見直せるようにした。また、その動画を元に全作業のマニュアルを作成し、有識者のレビューを受けることで誤った作業理解がない状態を目指した。結果、半分以上の業務を引き継ぎ、有識者の休職後も滞りなく保守案件を継続受注して対応することができた。</p>
+<hr>
+<h4>＃2 属性データベース取込ツールの改修</h4><p><strong>【概要】</strong><br>2DCAD開発会社が作成したExcelに設備部材、内装部材の属性情報を定義されており、それを自社ツールで取り込みしていたが、取り消し線書式が設定されたセルの文字列での取り込みが出来ていなかった。<br><strong>【課題】</strong><br>150件のExcelファイルを目視で取り消し線確認、手作業でのExcel修正しており、毎リリースで手間がかかっていた。<br>Excel操作に自社のOfficeCOMライブラリを使用していたが、取り消し線書式を取得する実装がされていなかった。また、OfficeCOMライブラリをカスタマイズできる有識者がチームにいなかった。<br><strong>【解決策と成果】</strong><br>COMの概念を学習し、OfficeCOMライブラリを拡張した。具体的にはFontクラスとStrikethroughプロパティを拡張して「<del>lrc_kitchen</del> lnc_kichen」といった1セルに取り消し線を含まない文字列の場合は1文字ずつ処理するよう対応した。結果、目視チェック、手作業修正がなくなり、リリースごとに3〜4人日の工数を短縮できた。</p>
+<hr>
+<h4>＃3 Excel出力時間短縮提案</h4><p><strong>【概要】</strong><br>数年の間、システムの機能追加や改善活動が行われていない状況が続いていた。保守対応の売上拡大、UX改善の観点からお客様に出力速度の改善提案を行う企画を立ち上げた。<br><strong>【課題】</strong><br>当システムのExcel出力にはOfficeCOMを使用しているが、excel.exeの起動時間ややり取りの回数によって処理の遅延が発生しており、1回の出力に2〜3分掛かってしまっていた。<br><strong>【解決策と成果】</strong><br>OpenXMLを使用した出力機能のリプレースを提案した。OpenXMLはClosedXMLに比べて学習コストが高いが、図形の操作が可能である点、処理速度の点において優位性があったため、採用した。処理速度を検証コードを作成し、画像貼り付け、テキスト挿入における操作で約350%の出力時間短縮になることが検証できた。<br>次に、費用対効果の算出を行なった。システムログから全国の月間出力回数が約500回とわかり、全体で月20時間程度の待ち時間が発生していた。1出力2分30秒とすると全体で月5.7時間の待ち時間に。月14.3時間の削減に繋がると試算。改修に係る工数は12人月で約1000万円と見積もった。これらの情報を元に提案を行なった。<br>結果、提案は棄却されてしまった。改善提案自体には好評いただけていたが、お客様の業績が大幅に低迷しており、システム改善の予算が確保出来なかったことが原因だった。お客様の状況を鑑みて提案する重要性に気付かされた。</p>
+<hr>
+<h4>＃4 インストーラー容量縮小対応</h4><p><strong>【概要】</strong><br>2013年にリリースして以来、当システムは過去の住宅仕様にも対応するため、リリースごとに再作成したデータベースや画像をインストールファイルに含める仕様だった。リリースを重ねるごとにインストールファイルが大きくなり、2021年にはインストールDVD-Rディスクの容量5GBを超えてしまうことが懸念された。そこで、インストーラーに含める過去ファイルを縮小する対応を行なった。私はバージョンアップで更新される場合にはユーザー環境から過去ファイルを一時退避できるようにInstallShieldの設定を変更する部分を担当した。<br><strong>【課題】</strong><br>当時のインストーラー初期設定者が退職しており、社内でInstallShieldの有識者がいなかった。<br>フルインストール、バージョンアップ共用インストーラーのため、フルインストールに影響しない改修が求められた。<br><strong>【解決策と成果】</strong><br>InstallShieldの公式マニュアルからインストール前後にバッチ処理を埋め込みできることを確認し、過去ファイルを一時退避させるバッチ処理をC#で実装した。結果、ディスク容量を減らしつつ、過去ファイルも残す形を実現できた。</p>
+<hr>
+<h4>＃5 パート社員・非エンジニア社員の教育</h4><p><strong>【概要】</strong><br>エンジニア社員の作業量が多く、パート社員への依頼作業が少ない、総務業務の縮小といった背景があった。そこで、業務内容全体を把握した上で、非エンジニアでも作業可能な部分を整理した。その後、開発人件費の軽減を目的に、パート社員・非エンジニア社員への人員増加を経営層に提案した。結果、2名(パート社員1名、非エンジニア社員1名)がチーム参加となり、その教育を担当した。<br><strong>【課題】</strong><br>2人とも開発作業は未経験であり、IT知識が乏しかった。パート社員は長らくテスターとしての勤務。非エンジニアは総務配属<br>また、教育と並行して保守対応を行う必要があった。<br><strong>【解決策と成果】</strong><br>専門用語を使わないように作業説明を行なった。作業説明後に口頭で知識確認の質問を行うことで、集中して説明を理解してもらうように工夫した。<br>また、モチベーションが下がらないように、知識確認の質問で正解できたら都度褒めるようにした。パート社員は作業範囲を広げてもっと働きたい、非エンジニア社員は総務以外の部署でも活躍したいという内発的動機付けに注目して、それぞれのやる気を引き出した。<br>一方で、CUIベースで行っていたGitリポジトリ操作を、TortoiseGitを使用してGUIでコミットが出来るようにし、Excelでの資料作成業務をツールで半自動化し、保守対応の工数を削減しながら教育を進めた。<br>結果、私が別プロジェクトに異動してからも保守対応を継続出来る体制が構築できた。</p>
+</div></div></div><div data-v-0d8f5e75="" class="p-resume-sp-menu__careers-contents p-career-list__item"><div data-v-0d8f5e75="" class="p-career-list__inner u-ai-center"><div data-v-0d8f5e75="" class="p-career-list__name-wrap"><h3 data-v-0d8f5e75="" class="p-career-list__name">【社内Proj】社内ツール日報アプリの開発</h3><span data-v-0d8f5e75="" class="text-muted">2021</span><span data-v-0d8f5e75="" class="text-muted">年/</span><span data-v-0d8f5e75="" class="text-muted">3ヶ月以内</span></div><div data-v-0d8f5e75="" class="p-career-list__operation-button u-ai-center"><a data-v-0d8f5e75="" class="p-career-list__edit-button"><i data-v-0d8f5e75="" class="fa fa-pencil"></i></a><div data-v-0d8f5e75="" class="p-career-list__expand"><!----><div data-v-0d8f5e75="" class="js-show-less"><i data-v-0d8f5e75="" class="fa-regular fa-chevron-up"></i></div></div></div></div><div data-v-0d8f5e75="" class="ibox-content-box m-n"><div data-v-0d8f5e75="" class="row m-t ibox-content-info-background m-t-xs" style=""><div data-v-0d8f5e75="" class="col-lg-12 col-md-12"><div data-v-0d8f5e75="" class="u-font-sm text-muted u-f u-ai-center"><i data-v-0d8f5e75="" class="fa fa-building m-r-xxs"></i><span data-v-0d8f5e75="">企業のみに公開</span></div></div><div data-v-0d8f5e75="" class="col-lg-3 col-md-3 m-b"><span data-v-0d8f5e75="">プロジェクトカテゴリ</span></div><div data-v-0d8f5e75="" class="col-lg-9 col-md-9 m-b"><div data-v-0d8f5e75="" class="ibox-content-taglist"><li data-v-0d8f5e75="" class="c-tag c-tag--s c-tag--border-gray3"><span data-v-0d8f5e75="">webサービス / その他</span></li></div></div></div></div><div data-v-0d8f5e75="" class="ibox-content-info-background" style=""><div data-v-0d8f5e75="" class="row"><div data-v-0d8f5e75="" class="col-lg-12 col-md-12"><div data-v-0d8f5e75="" class="u-font-sm text-muted u-f u-ai-center"><i data-v-0d8f5e75="" class="fa fa-globe-asia m-r-xxs"></i><span data-v-0d8f5e75="">全体公開</span></div></div><div data-v-0d8f5e75="" class="col-lg-3 col-md-3 m-b">担当工程</div><div data-v-0d8f5e75="" class="col-lg-9 col-md-9 m-b"><div data-v-0d8f5e75="" class="ibox-content-taglist"><li data-v-0d8f5e75="" class="c-tag c-tag--s c-tag--border-gray3">要件定義</li><li data-v-0d8f5e75="" class="c-tag c-tag--s c-tag--border-gray3">設計</li><li data-v-0d8f5e75="" class="c-tag c-tag--s c-tag--border-gray3">コーディング</li><li data-v-0d8f5e75="" class="c-tag c-tag--s c-tag--border-gray3">テスト</li><li data-v-0d8f5e75="" class="c-tag c-tag--s c-tag--border-gray3">運用/保守</li></div></div></div><div data-v-0d8f5e75="" class="row"><div data-v-0d8f5e75="" class="col-lg-12 col-md-12"><div data-v-0d8f5e75="" class="u-font-sm text-muted u-f u-ai-center"><i data-v-0d8f5e75="" class="fa fa-globe-asia m-r-xxs"></i><span data-v-0d8f5e75="">全体公開</span></div></div><div data-v-0d8f5e75="" class="col-lg-3 col-md-3 m-b">経験した職種・役割</div><div data-v-0d8f5e75="" class="col-lg-9 col-md-9 m-b"><div data-v-0d8f5e75="" class="ibox-content-taglist"><li data-v-0d8f5e75="" class="c-tag c-tag--s c-tag--border-gray3">バックエンド</li><li data-v-0d8f5e75="" class="c-tag c-tag--s c-tag--border-gray3">フロントエンド</li></div></div></div><div data-v-0d8f5e75="" class="row"><div data-v-0d8f5e75="" class="col-lg-12 col-md-12"><div data-v-0d8f5e75="" class="u-font-sm text-muted u-f u-ai-center"><i data-v-0d8f5e75="" class="fa fa-globe-asia m-r-xxs"></i><span data-v-0d8f5e75="">全体公開</span></div></div><div data-v-0d8f5e75="" class="col-lg-3 col-md-3 m-b">使用技術</div><div data-v-0d8f5e75="" class="col-lg-9 col-md-9 m-b"><div data-v-0d8f5e75="" class="ibox-content-taglist"><li data-v-0d8f5e75="" class="c-tag c-tag--s c-tag--border-gray3 c-tag--s-rounded">C#</li><li data-v-0d8f5e75="" class="c-tag c-tag--s c-tag--border-gray3 c-tag--s-rounded">MySQL</li><li data-v-0d8f5e75="" class="c-tag c-tag--s c-tag--border-gray3 c-tag--s-rounded">ASP.NET Core</li></div></div></div></div><div data-v-0d8f5e75="" class="ibox-content-box" style=""><div data-v-0d8f5e75="" class="ibox-content-text js-content-text markdown-style"><h4>プロジェクト概要</h4><p>1日の終わりに社員全員が日報を作成していた。当初、Excelで作成していたが、ファイル保存先をわざわざ開かなければならない、読みたい日報を1つ一つ開からなければならない、といった不満があった。そこで、日報を書きやすく読みやすくするWebアプリを開発することになった。</p>
+<ul>
+<li><strong>プロジェクト内容</strong>: 社内ツールの日報アプリの開発 </li>
+<li><strong>プロジェクトメンバー</strong>: 4人（PM1人、エンジニア3人。ただし開発は1人で実施。） </li>
+</ul>
+<hr>
+<h4>担当内容</h4><p>要件定義、設計、開発、テスト、運用までトータルして担当した。開発は自分1人で担当した。</p>
+<ul>
+<li><strong>システム要件整理</strong></li>
+<li><strong>画面デザイン</strong></li>
+<li><strong>データベース設計</strong></li>
+<li><strong>ユースケース/データフロー/ER/IPO図作成</strong></li>
+<li><strong>日報作成機能の実装</strong></li>
+<li><strong>日報閲覧機能の実装</strong></li>
+<li><strong>機能テスト</strong></li>
+</ul>
+<hr>
+<h4>使用技術</h4><ul>
+<li>C#(バックエンド)</li>
+<li>Razor(フロントエンド)</li>
+<li>ASP.NET Core MVC</li>
+<li>Entity Framework Core</li>
+<li>MySQL</li>
+</ul>
+<hr>
+<h4>課題</h4><ol>
+<li>UIをゼロから考案しなければならない</li>
+<li>上流工程の経験がない</li>
+<li>未経験の技術で作成しなければならない</li>
+</ol>
+<hr>
+<h4>解決策と成果、工夫した点</h4><ol>
+<li><p><strong>機能から連想した他システムを参考にシステムのUIをデザインする</strong><br>まずはExcelでは出来なかった前日の日報と見比べたい、作成状況をカレンダーに表示して書き忘れを防止したい、などの機能を整理した。そこから、システムの機能一覧を整理して類似機能ごとに、ホーム画面、日報作成画面、日報閲覧画面、管理者画面に分けてUIを検討した。<br>書く・見る機能からメールを連想して、GmailやThunderbird、OutlookなどのUIを参考に、新システムのUIをデザインした。特に、Outlookのカレンダー機能からホーム画面で日報の作成状況を表示するミニカレンダー機能、Thunderbirdのテンプレート機能から前日日報のコピー機能の着想を得た。結果、社内では非常に使いやすいUIと好評を頂き、9割の社員に利用されている。</p>
+</li>
+<li><p><strong>他プロジェクトの要件定義書、設計書を参考に上流工程を経験</strong><br>PMや他エンジニアは上流のみ参加され、フォローして頂きながら開発ドキュメントを作成した。まず、要件定義書にはシステム構成、画面遷移、ユースケース、データフロー図、 ER図を作成した。次に、設計書にはFigmaを用いた画面デザイン、クラス図、IPO図を作成した。要件定義工程ではお客様に伝わるシステム方針を、設計工程ではどんなエンジニアでも作ることができる開発方針を記載するようにした。結果、開発ドキュメントが新人教育のサンプルとして使用されることになった。</p>
+</li>
+<li><p><strong>ASP.NET Core MVCフレームワークを学習しながら開発</strong><br>個人開発でASP.NET RazorPagesを使用した開発経験こそあったものの、ASP.NET Core MVCを使用した開発経験はなかった。公式チュートリアルを見ながら理解を深め、サンプルアプリを作るなどして学習と実装を並行して進めた。結果、動作するアプリを完成させることが出来たものの、ソースコードは煩雑な仕上がりになってしまった。現在はプロジェクト終了後に隙間時間でリファクタリングを行っている。</p>
+</li>
+</ol>
+</div></div></div><div data-v-0d8f5e75="" class="p-resume-sp-menu__careers-contents p-career-list__item"><div data-v-0d8f5e75="" class="p-career-list__inner u-ai-center"><div data-v-0d8f5e75="" class="p-career-list__name-wrap"><h3 data-v-0d8f5e75="" class="p-career-list__name">【SES】共有PCの稼働ログ分析結果出力ツールの開発・テスト</h3><span data-v-0d8f5e75="" class="text-muted">2024</span><span data-v-0d8f5e75="" class="text-muted">年/</span><span data-v-0d8f5e75="" class="text-muted">3ヶ月以内</span></div><div data-v-0d8f5e75="" class="p-career-list__operation-button u-ai-center"><a data-v-0d8f5e75="" class="p-career-list__edit-button"><i data-v-0d8f5e75="" class="fa fa-pencil"></i></a><div data-v-0d8f5e75="" class="p-career-list__expand"><!----><div data-v-0d8f5e75="" class="js-show-less"><i data-v-0d8f5e75="" class="fa-regular fa-chevron-up"></i></div></div></div></div><div data-v-0d8f5e75="" class="ibox-content-box m-n"><div data-v-0d8f5e75="" class="row m-t ibox-content-info-background m-t-xs" style=""><div data-v-0d8f5e75="" class="col-lg-12 col-md-12"><div data-v-0d8f5e75="" class="u-font-sm text-muted u-f u-ai-center"><i data-v-0d8f5e75="" class="fa fa-building m-r-xxs"></i><span data-v-0d8f5e75="">企業のみに公開</span></div></div><div data-v-0d8f5e75="" class="col-lg-3 col-md-3 m-b"><span data-v-0d8f5e75="">プロジェクトカテゴリ</span></div><div data-v-0d8f5e75="" class="col-lg-9 col-md-9 m-b"><div data-v-0d8f5e75="" class="ibox-content-taglist"><li data-v-0d8f5e75="" class="c-tag c-tag--s c-tag--border-gray3"><span data-v-0d8f5e75="">業務システム</span></li></div></div></div></div><div data-v-0d8f5e75="" class="ibox-content-info-background" style=""><div data-v-0d8f5e75="" class="row"><div data-v-0d8f5e75="" class="col-lg-12 col-md-12"><div data-v-0d8f5e75="" class="u-font-sm text-muted u-f u-ai-center"><i data-v-0d8f5e75="" class="fa fa-globe-asia m-r-xxs"></i><span data-v-0d8f5e75="">全体公開</span></div></div><div data-v-0d8f5e75="" class="col-lg-3 col-md-3 m-b">担当工程</div><div data-v-0d8f5e75="" class="col-lg-9 col-md-9 m-b"><div data-v-0d8f5e75="" class="ibox-content-taglist"><li data-v-0d8f5e75="" class="c-tag c-tag--s c-tag--border-gray3">コーディング</li><li data-v-0d8f5e75="" class="c-tag c-tag--s c-tag--border-gray3">テスト</li></div></div></div><div data-v-0d8f5e75="" class="row"><div data-v-0d8f5e75="" class="col-lg-12 col-md-12"><div data-v-0d8f5e75="" class="u-font-sm text-muted u-f u-ai-center"><i data-v-0d8f5e75="" class="fa fa-globe-asia m-r-xxs"></i><span data-v-0d8f5e75="">全体公開</span></div></div><div data-v-0d8f5e75="" class="col-lg-3 col-md-3 m-b">経験した職種・役割</div><div data-v-0d8f5e75="" class="col-lg-9 col-md-9 m-b"><div data-v-0d8f5e75="" class="ibox-content-taglist"><li data-v-0d8f5e75="" class="c-tag c-tag--s c-tag--border-gray3">バックエンド</li><li data-v-0d8f5e75="" class="c-tag c-tag--s c-tag--border-gray3">フロントエンド</li></div></div></div><div data-v-0d8f5e75="" class="row"><div data-v-0d8f5e75="" class="col-lg-12 col-md-12"><div data-v-0d8f5e75="" class="u-font-sm text-muted u-f u-ai-center"><i data-v-0d8f5e75="" class="fa fa-globe-asia m-r-xxs"></i><span data-v-0d8f5e75="">全体公開</span></div></div><div data-v-0d8f5e75="" class="col-lg-3 col-md-3 m-b">使用技術</div><div data-v-0d8f5e75="" class="col-lg-9 col-md-9 m-b"><div data-v-0d8f5e75="" class="ibox-content-taglist"><li data-v-0d8f5e75="" class="c-tag c-tag--s c-tag--border-gray3 c-tag--s-rounded">C#</li><li data-v-0d8f5e75="" class="c-tag c-tag--s c-tag--border-gray3 c-tag--s-rounded">.NET Framework</li><li data-v-0d8f5e75="" class="c-tag c-tag--s c-tag--border-gray3 c-tag--s-rounded">PostgreSQL</li></div></div></div></div><div data-v-0d8f5e75="" class="ibox-content-box" style=""><div data-v-0d8f5e75="" class="ibox-content-text js-content-text markdown-style"><h4>部署移動の背景</h4><p>社内で3DCADソリューション事業を進めるための部署が新設された。協力会社で3DCADソリューション事業を行っている会社様と協業し、ノウハウを蓄積するためにSESでの案件に参加するようになった。私は前述の社内ツールが評価され、新部署へ異動することになった。</p>
+<hr>
+<h4>プロジェクト概要</h4><ul>
+<li><strong>プロジェクト内容</strong>: お客様社内共有PCで収集したログを格納したDBからアプリ使用時間ログとCADライセンス稼働時間ログ、ライセンス稼働率を計算してExcelに出力するツールの開発にSESで参加した。</li>
+<li><strong>プロジェクト規模</strong>: 約700万円(約6人月)</li>
+<li><strong>プロジェクトメンバー</strong>: 4名(PM1名、開発3名)</li>
+</ul>
+<hr>
+<h4>担当内容</h4><ul>
+<li><strong>ライセンス合計/ライセンス平均稼働時間/ライセンス稼働率算出機能の実装</strong></li>
+<li><strong>他開発機能のテスター</strong></li>
+</ul>
+<hr>
+<h4>使用技術</h4><ul>
+<li>C#</li>
+<li>.NET Framework</li>
+<li>PostgreSQL</li>
+</ul>
+<hr>
+<h4>課題</h4><ul>
+<li>初めての取引先かつフルリモートでのSES業務で仕事での信頼関係がなかった</li>
+<li>アプリケーション実行時のクライアントサーバーとデータベースサーバーが離れた場所にあった</li>
+</ul>
+<hr>
+<h4>解決策と成果、工夫した点</h4><ol>
+<li><p><strong>仕事の向き合い方を行動で示す</strong><br>連絡が来たら5分以内に返信する、依頼された作業は必ず納期の前日までには作業完了することで仕事ぶりをアピールした。また、仕事の品質を落とさないように提出前、連絡前に必ずセルフチェックすることを心掛けた。</p>
+</li>
+<li><p><strong>DBクエリ数、レスポンスデータを最小限に実装</strong><br>1回の問い合わせにミリ秒程度の遅延が発生しており、クエリ数やレスポンスデータ数が大きくなると出力に平均10秒程度かかってしまっていた。そこで、一定以上のデータ数の場合は実行確認ダイアログを表示する対応を行い、SELECT文を工夫し、なるべく1つのクエリでデータを効率的に取得する対応を行った。結果、実行時間は平均2秒ほどに短縮し、UXを向上できた。</p>
+</li>
+</ol>
+</div></div></div><div data-v-0d8f5e75="" class="p-resume-sp-menu__careers-contents p-career-list__item"><div data-v-0d8f5e75="" class="p-career-list__inner u-ai-center"><div data-v-0d8f5e75="" class="p-career-list__name-wrap"><h3 data-v-0d8f5e75="" class="p-career-list__name">【SES】3DCADの部品属性編集ツールの開発</h3><span data-v-0d8f5e75="" class="text-muted">2025</span><span data-v-0d8f5e75="" class="text-muted">年/</span><span data-v-0d8f5e75="" class="text-muted">半年以内</span></div><div data-v-0d8f5e75="" class="p-career-list__operation-button u-ai-center"><a data-v-0d8f5e75="" class="p-career-list__edit-button"><i data-v-0d8f5e75="" class="fa fa-pencil"></i></a><div data-v-0d8f5e75="" class="p-career-list__expand"><!----><div data-v-0d8f5e75="" class="js-show-less"><i data-v-0d8f5e75="" class="fa-regular fa-chevron-up"></i></div></div></div></div><div data-v-0d8f5e75="" class="ibox-content-box m-n"><div data-v-0d8f5e75="" class="row m-t ibox-content-info-background m-t-xs" style=""><div data-v-0d8f5e75="" class="col-lg-12 col-md-12"><div data-v-0d8f5e75="" class="u-font-sm text-muted u-f u-ai-center"><i data-v-0d8f5e75="" class="fa fa-building m-r-xxs"></i><span data-v-0d8f5e75="">企業のみに公開</span></div></div><div data-v-0d8f5e75="" class="col-lg-3 col-md-3 m-b"><span data-v-0d8f5e75="">プロジェクトカテゴリ</span></div><div data-v-0d8f5e75="" class="col-lg-9 col-md-9 m-b"><div data-v-0d8f5e75="" class="ibox-content-taglist"><li data-v-0d8f5e75="" class="c-tag c-tag--s c-tag--border-gray3"><span data-v-0d8f5e75="">業務システム</span></li></div></div></div></div><div data-v-0d8f5e75="" class="ibox-content-info-background" style=""><div data-v-0d8f5e75="" class="row"><div data-v-0d8f5e75="" class="col-lg-12 col-md-12"><div data-v-0d8f5e75="" class="u-font-sm text-muted u-f u-ai-center"><i data-v-0d8f5e75="" class="fa fa-globe-asia m-r-xxs"></i><span data-v-0d8f5e75="">全体公開</span></div></div><div data-v-0d8f5e75="" class="col-lg-3 col-md-3 m-b">担当工程</div><div data-v-0d8f5e75="" class="col-lg-9 col-md-9 m-b"><div data-v-0d8f5e75="" class="ibox-content-taglist"><li data-v-0d8f5e75="" class="c-tag c-tag--s c-tag--border-gray3">コーディング</li><li data-v-0d8f5e75="" class="c-tag c-tag--s c-tag--border-gray3">テスト</li></div></div></div><div data-v-0d8f5e75="" class="row"><div data-v-0d8f5e75="" class="col-lg-12 col-md-12"><div data-v-0d8f5e75="" class="u-font-sm text-muted u-f u-ai-center"><i data-v-0d8f5e75="" class="fa fa-globe-asia m-r-xxs"></i><span data-v-0d8f5e75="">全体公開</span></div></div><div data-v-0d8f5e75="" class="col-lg-3 col-md-3 m-b">経験した職種・役割</div><div data-v-0d8f5e75="" class="col-lg-9 col-md-9 m-b"><div data-v-0d8f5e75="" class="ibox-content-taglist"><li data-v-0d8f5e75="" class="c-tag c-tag--s c-tag--border-gray3">バックエンド</li><li data-v-0d8f5e75="" class="c-tag c-tag--s c-tag--border-gray3">フロントエンド</li></div></div></div><div data-v-0d8f5e75="" class="row"><div data-v-0d8f5e75="" class="col-lg-12 col-md-12"><div data-v-0d8f5e75="" class="u-font-sm text-muted u-f u-ai-center"><i data-v-0d8f5e75="" class="fa fa-globe-asia m-r-xxs"></i><span data-v-0d8f5e75="">全体公開</span></div></div><div data-v-0d8f5e75="" class="col-lg-3 col-md-3 m-b">使用技術</div><div data-v-0d8f5e75="" class="col-lg-9 col-md-9 m-b"><div data-v-0d8f5e75="" class="ibox-content-taglist"><li data-v-0d8f5e75="" class="c-tag c-tag--s c-tag--border-gray3 c-tag--s-rounded">Visual Basic</li><li data-v-0d8f5e75="" class="c-tag c-tag--s c-tag--border-gray3 c-tag--s-rounded">Visual Basic .NET</li></div></div></div></div><div data-v-0d8f5e75="" class="ibox-content-box" style=""><div data-v-0d8f5e75="" class="ibox-content-text js-content-text markdown-style"><h4>プロジェクト概要</h4><p>3DCAD上の部品の属性情報(部品名、素材、規格番号、リビジョンなど)を編集したり、編集した属性情報を3DCADの図面にCOMで出力したりする機能を備えたWindows系のツール開発プロジェクトにSESで参加した。2フェーズに分かれており、第1フェーズの途中から参画した。</p>
+<ul>
+<li><strong>プロジェクト内容</strong>:  3DCADの部品属性編集Editorツールの開発</li>
+<li><strong>プロジェクト規模</strong>:  第1フェーズ約1000万円(約8.5人月)、第2フェーズは見積途中</li>
+<li><strong>プロジェクトメンバー</strong>: 5人（客先PM1人、客先エンジニア2人。自社エンジニア2人） </li>
+</ul>
+<hr>
+<h4>担当内容</h4><p>第1フェーズ：3ヶ月間の契約(テスト、ドキュメント作成)<br>第2フェーズ：3ヶ月間の契約(開発、テスト、ドキュメント作成)<br>で以下を担当した。</p>
+<ul>
+<li><strong>機能テスト</strong></li>
+<li><strong>リバースエンジニアリングで設計書を作成</strong></li>
+<li><strong>新人教育</strong></li>
+<li><strong>DataGridViewのテンプレート読み込み機能の実装</strong></li>
+<li><strong>DataGridViewのコンテキストメニュー行列追加削除の実装</strong></li>
+<li><strong>COMでの図面出力機能改修</strong></li>
+</ul>
+<hr>
+<h4>使用技術</h4><ul>
+<li>VB.NET</li>
+<li>Java</li>
+</ul>
+<hr>
+<h4>課題</h4><ol>
+<li>参画時点で1~2週間程度のスケジュール遅延が発生していた</li>
+<li>設計書が未着手のまま実装が行われていた</li>
+<li>プロジェクト経験、プログラミング経験のない新人と2人での参画</li>
+<li>VB.NETでの開発は未経験であった</li>
+</ol>
+<hr>
+<h4>解決策と成果、工夫した点</h4><ol>
+<li><p><strong>機能テストと並行してソースリーディングを進めた</strong><br>機能テストは客先エンジニアが作成したシナリオテストを元に行った。テスト時点で1~2週間程度スケジュール遅れが発生しており、テストを進めると50件ほどの不具合が見つかった。納期を考慮すると全ての不具合を開発者が調査・対応するのは難しいと判断し、PMと相談の上、テスターの私もソースコードを読み、不具合の原因箇所を添えて不具合指摘をあげるようにした。結果、開発の負担が大幅に減り、納期に間に合うようリリースすることができた。</p>
+</li>
+<li><p><strong>ソースから仕様を把握して設計資料を作成</strong><br>テスト中にVB.NETのソースリーディングを進めたことを客先PMから評価いただき、未着手だった設計書の内部設計(IPO図と処理詳細)を記載する作業を依頼された。そこで、処理の流れを明確にするために、ログ出力クラスを実装して各メソッドの開始終了時にログメソッドを仕込み、全体の処理の流れを把握した。処理詳細部分は泥臭くソースを読み、設計資料に反映させた。</p>
+</li>
+<li><p><strong>新人の学習度合いに合わせたフォローを実施</strong><br>まず、心理的安全性を確保することが重要だと考えた。何でも相談しやすい雰囲気作りを行うため、ランチやサシ飲みにいったり、雑談をしたりして、相談しやすい先輩を務めた。次に、業務内では、分からない用語や作業に直面した場合、15分は自力で考え、調べるように促した。業務での質問があった場合には、質問の内容や質問の仕方にもフィードバックした。加えて、PMとのレスポンス、タスク管理、納期管理は新人の分も含めて実施した。その結果、本人の学習努力によるところは大きいが、第2フェーズも2人で開発担当を含めた契約を継続することができた。</p>
+</li>
+<li><p><strong>C#.NETの開発知識を活かした開発</strong><br>言語は違うが、同じフレームワークを用いた開発のため、VB.NETは基本文法の学習にとどめた。.NET FrameworkのコンポーネントであるDataGridView関連機能では過去に自信がC#で開発したツールを参考にしながら、DataTableをバインドして外部ファイルのCSVを取り込むテンプレート機能を実装し、取り込み後のDataGridViewをコンテキストメニューから自在に行列追加削除できるよう機能追加した。また、3DCADに図面出力する機能では前部署の保守対応で培ったCOMの知識を活用し、整形した出力情報/出力設定で図面に部品属性情報が出力できるように実装した。結果、滞りなく担当機能の開発を進めることができた。</p>
+</li>
+</ol>
+</div></div></div><a data-v-0d8f5e75="" href="/user/resume/career/new" class="p-career-list__pjt-add"><i data-v-0d8f5e75="" class="fa fa-plus-circle"></i>プロジェクトを追加する</a><div data-v-0d8f5e75="" class="text-right m-t-md m-b-xs"><a data-v-0d8f5e75="" href="/user/redpen">フィードバック一覧を見る</a></div><div data-v-0d8f5e75=""><div data-v-0d8f5e75="" class="draft-modal-background" style="display: none;"><div data-v-0d8f5e75="" class="draft-modal-body"><div data-v-0d8f5e75="" class="ibox-content-modal"><div data-v-0d8f5e75="" class="modal-dialog p-career-list__modal"><div data-v-0d8f5e75="" class="modal-content"><div data-v-0d8f5e75="" class="p-career-list__modal-title u-font-xl">並べ替え・削除</div><div data-v-0d8f5e75="" class="p-career-list__modal-career-item-wrap"><div data-v-0d8f5e75="" class="p-career-list__modal-career-item"><div data-v-0d8f5e75="" class="p-career-list__modal-career-sort-button"><!----><div data-v-0d8f5e75="" data-scroll="true" href="#career-field-1" class="p-career-list__modal-career-sort-button-down"><i data-v-0d8f5e75="" class="fa-regular fa-chevron-down"></i></div></div><div data-v-0d8f5e75="" class="p-career-list__modal-career-inner u-ai-center"><div data-v-0d8f5e75="" class="p-career-list__modal-career-name-wrap"><div data-v-0d8f5e75="" class="p-career-list__modal-career-name">【個人受託開発】個別指導塾内システムの営業/設計/開発/保守運用</div><div data-v-0d8f5e75="" class="u-font-sm m-t-sm"><span data-v-0d8f5e75="" class="text-muted">2024</span><span data-v-0d8f5e75="" class="text-muted">年/</span><span data-v-0d8f5e75="" class="text-muted">3ヶ月以内</span></div></div><div data-v-0d8f5e75="" class="p-career-list__modal-career-operation-button"><span data-v-0d8f5e75=""><a data-v-0d8f5e75="" class="btn btn-md btn-default btn-outline"><i data-v-0d8f5e75="" class="fa fa-trash-o"></i></a></span></div></div></div><div data-v-0d8f5e75="" class="p-career-list__modal-career-item"><div data-v-0d8f5e75="" class="p-career-list__modal-career-sort-button"><div data-v-0d8f5e75="" data-scroll="true" href="#career-field-0" class="p-career-list__modal-career-sort-button-up"><i data-v-0d8f5e75="" class="fa-regular fa-chevron-up"></i></div><div data-v-0d8f5e75="" data-scroll="true" href="#career-field-2" class="p-career-list__modal-career-sort-button-down"><i data-v-0d8f5e75="" class="fa-regular fa-chevron-down"></i></div></div><div data-v-0d8f5e75="" class="p-career-list__modal-career-inner u-ai-center"><div data-v-0d8f5e75="" class="p-career-list__modal-career-name-wrap"><div data-v-0d8f5e75="" class="p-career-list__modal-career-name">【個人開発】薬剤師国家試験の過去問演習アプリの構築と運用</div><div data-v-0d8f5e75="" class="u-font-sm m-t-sm"><span data-v-0d8f5e75="" class="text-muted">2023</span><span data-v-0d8f5e75="" class="text-muted">年/</span><span data-v-0d8f5e75="" class="text-muted">2年以上</span></div></div><div data-v-0d8f5e75="" class="p-career-list__modal-career-operation-button"><span data-v-0d8f5e75=""><a data-v-0d8f5e75="" class="btn btn-md btn-default btn-outline"><i data-v-0d8f5e75="" class="fa fa-trash-o"></i></a></span></div></div></div><div data-v-0d8f5e75="" class="p-career-list__modal-career-item"><div data-v-0d8f5e75="" class="p-career-list__modal-career-sort-button"><div data-v-0d8f5e75="" data-scroll="true" href="#career-field-1" class="p-career-list__modal-career-sort-button-up"><i data-v-0d8f5e75="" class="fa-regular fa-chevron-up"></i></div><div data-v-0d8f5e75="" data-scroll="true" href="#career-field-3" class="p-career-list__modal-career-sort-button-down"><i data-v-0d8f5e75="" class="fa-regular fa-chevron-down"></i></div></div><div data-v-0d8f5e75="" class="p-career-list__modal-career-inner u-ai-center"><div data-v-0d8f5e75="" class="p-career-list__modal-career-name-wrap"><div data-v-0d8f5e75="" class="p-career-list__modal-career-name">【個人受託開発】ブランドリセールWebアプリの営業/設計/開発/保守運用</div><div data-v-0d8f5e75="" class="u-font-sm m-t-sm"><span data-v-0d8f5e75="" class="text-muted">2025</span><span data-v-0d8f5e75="" class="text-muted">年/</span><span data-v-0d8f5e75="" class="text-muted">半年以内</span></div></div><div data-v-0d8f5e75="" class="p-career-list__modal-career-operation-button"><span data-v-0d8f5e75=""><a data-v-0d8f5e75="" class="btn btn-md btn-default btn-outline"><i data-v-0d8f5e75="" class="fa fa-trash-o"></i></a></span></div></div></div><div data-v-0d8f5e75="" class="p-career-list__modal-career-item"><div data-v-0d8f5e75="" class="p-career-list__modal-career-sort-button"><div data-v-0d8f5e75="" data-scroll="true" href="#career-field-2" class="p-career-list__modal-career-sort-button-up"><i data-v-0d8f5e75="" class="fa-regular fa-chevron-up"></i></div><div data-v-0d8f5e75="" data-scroll="true" href="#career-field-4" class="p-career-list__modal-career-sort-button-down"><i data-v-0d8f5e75="" class="fa-regular fa-chevron-down"></i></div></div><div data-v-0d8f5e75="" class="p-career-list__modal-career-inner u-ai-center"><div data-v-0d8f5e75="" class="p-career-list__modal-career-name-wrap"><div data-v-0d8f5e75="" class="p-career-list__modal-career-name">【保守運用】大手住宅メーカー営業支援システムの保守・運用</div><div data-v-0d8f5e75="" class="u-font-sm m-t-sm"><span data-v-0d8f5e75="" class="text-muted">2021</span><span data-v-0d8f5e75="" class="text-muted">年/</span><span data-v-0d8f5e75="" class="text-muted">2年以上</span></div></div><div data-v-0d8f5e75="" class="p-career-list__modal-career-operation-button"><span data-v-0d8f5e75=""><a data-v-0d8f5e75="" class="btn btn-md btn-default btn-outline"><i data-v-0d8f5e75="" class="fa fa-trash-o"></i></a></span></div></div></div><div data-v-0d8f5e75="" class="p-career-list__modal-career-item"><div data-v-0d8f5e75="" class="p-career-list__modal-career-sort-button"><div data-v-0d8f5e75="" data-scroll="true" href="#career-field-3" class="p-career-list__modal-career-sort-button-up"><i data-v-0d8f5e75="" class="fa-regular fa-chevron-up"></i></div><div data-v-0d8f5e75="" data-scroll="true" href="#career-field-5" class="p-career-list__modal-career-sort-button-down"><i data-v-0d8f5e75="" class="fa-regular fa-chevron-down"></i></div></div><div data-v-0d8f5e75="" class="p-career-list__modal-career-inner u-ai-center"><div data-v-0d8f5e75="" class="p-career-list__modal-career-name-wrap"><div data-v-0d8f5e75="" class="p-career-list__modal-career-name">【社内Proj】社内ツール日報アプリの開発</div><div data-v-0d8f5e75="" class="u-font-sm m-t-sm"><span data-v-0d8f5e75="" class="text-muted">2021</span><span data-v-0d8f5e75="" class="text-muted">年/</span><span data-v-0d8f5e75="" class="text-muted">3ヶ月以内</span></div></div><div data-v-0d8f5e75="" class="p-career-list__modal-career-operation-button"><span data-v-0d8f5e75=""><a data-v-0d8f5e75="" class="btn btn-md btn-default btn-outline"><i data-v-0d8f5e75="" class="fa fa-trash-o"></i></a></span></div></div></div><div data-v-0d8f5e75="" class="p-career-list__modal-career-item"><div data-v-0d8f5e75="" class="p-career-list__modal-career-sort-button"><div data-v-0d8f5e75="" data-scroll="true" href="#career-field-4" class="p-career-list__modal-career-sort-button-up"><i data-v-0d8f5e75="" class="fa-regular fa-chevron-up"></i></div><div data-v-0d8f5e75="" data-scroll="true" href="#career-field-6" class="p-career-list__modal-career-sort-button-down"><i data-v-0d8f5e75="" class="fa-regular fa-chevron-down"></i></div></div><div data-v-0d8f5e75="" class="p-career-list__modal-career-inner u-ai-center"><div data-v-0d8f5e75="" class="p-career-list__modal-career-name-wrap"><div data-v-0d8f5e75="" class="p-career-list__modal-career-name">【SES】共有PCの稼働ログ分析結果出力ツールの開発・テスト</div><div data-v-0d8f5e75="" class="u-font-sm m-t-sm"><span data-v-0d8f5e75="" class="text-muted">2024</span><span data-v-0d8f5e75="" class="text-muted">年/</span><span data-v-0d8f5e75="" class="text-muted">3ヶ月以内</span></div></div><div data-v-0d8f5e75="" class="p-career-list__modal-career-operation-button"><span data-v-0d8f5e75=""><a data-v-0d8f5e75="" class="btn btn-md btn-default btn-outline"><i data-v-0d8f5e75="" class="fa fa-trash-o"></i></a></span></div></div></div><div data-v-0d8f5e75="" class="p-career-list__modal-career-item"><div data-v-0d8f5e75="" class="p-career-list__modal-career-sort-button"><div data-v-0d8f5e75="" data-scroll="true" href="#career-field-5" class="p-career-list__modal-career-sort-button-up"><i data-v-0d8f5e75="" class="fa-regular fa-chevron-up"></i></div><!----></div><div data-v-0d8f5e75="" class="p-career-list__modal-career-inner u-ai-center"><div data-v-0d8f5e75="" class="p-career-list__modal-career-name-wrap"><div data-v-0d8f5e75="" class="p-career-list__modal-career-name">【SES】3DCADの部品属性編集ツールの開発</div><div data-v-0d8f5e75="" class="u-font-sm m-t-sm"><span data-v-0d8f5e75="" class="text-muted">2025</span><span data-v-0d8f5e75="" class="text-muted">年/</span><span data-v-0d8f5e75="" class="text-muted">半年以内</span></div></div><div data-v-0d8f5e75="" class="p-career-list__modal-career-operation-button"><span data-v-0d8f5e75=""><a data-v-0d8f5e75="" class="btn btn-md btn-default btn-outline"><i data-v-0d8f5e75="" class="fa fa-trash-o"></i></a></span></div></div></div></div><div data-v-0d8f5e75="" class="p-career-list__modal-submit"><button data-v-0d8f5e75="" class="btn btn-white">キャンセル</button><button data-v-0d8f5e75="" class="btn btn-primary">保存</button></div></div></div></div></div></div></div></div>

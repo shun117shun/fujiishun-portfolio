@@ -1,65 +1,90 @@
-import Image from "next/image";
+"use client";
 
-export default function Home() {
+import { useState } from "react";
+
+import { ContactForm } from "@/components/contact-form";
+import { ProjectDetailModal } from "@/components/project-detail-modal";
+import { ProjectCard } from "@/components/project-card";
+import { SiteHeader } from "@/components/site-header";
+import { SkillSection } from "@/components/skill-section";
+import { projects } from "@/lib/data/projects";
+import { profile } from "@/lib/data/profile";
+import type { Project } from "@/lib/types/project";
+
+export default function HomePage() {
+  const [selectedProject, setSelectedProject] = useState<Project | null>(null);
+
   return (
-    <div className="flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex min-h-screen w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
+    <main className="min-h-screen bg-background/80">
+      <SiteHeader />
+
+      <div className="mx-auto max-w-6xl space-y-20 px-6 py-14 md:px-10 md:py-20">
+        <section className="fade-in-up space-y-6 scroll-mt-24" id="hero">
+          <p className="text-sm font-semibold tracking-[0.18em] text-primary/80">
+            FULL-STACK BRIDGE SE
           </p>
-        </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
-    </div>
+          <h1 className="max-w-3xl text-3xl leading-tight font-bold tracking-tight md:text-5xl md:leading-[1.15]">
+            技術×ビジネス提案でプロジェクトを成功に導く
+          </h1>
+          <p className="max-w-3xl text-[15px] leading-8 text-muted-foreground md:text-lg md:leading-8">
+            フルスタック開発の実装力と、提案・受注・マネジメントの現場経験を
+            両立。課題定義から運用改善まで一気通貫で伴走し、成果に直結する
+            プロジェクト推進を行います。
+          </p>
+        </section>
+
+        <section
+          id="about"
+          className="surface-card fade-in-up-delay scroll-mt-24 space-y-4 rounded-2xl border px-6 py-7 md:px-8"
+        >
+          <h2 className="text-lg font-semibold md:text-xl">About</h2>
+          <p className="max-w-4xl text-sm leading-7 text-muted-foreground md:text-base md:leading-8">
+            {profile.summary}
+          </p>
+        </section>
+
+        <section id="projects" className="space-y-7 scroll-mt-24">
+          <div className="flex flex-col gap-2">
+            <h2 className="text-lg font-semibold md:text-xl">Project Gallery</h2>
+            <p className="text-sm leading-7 text-muted-foreground">
+              役割・規模・インパクトを軸に、成果が伝わるプロジェクト実績を掲載
+            </p>
+          </div>
+          <div className="grid gap-5 md:gap-6 sm:grid-cols-2 xl:grid-cols-3">
+            {projects.map((project) => (
+              <ProjectCard
+                key={project.id}
+                project={project}
+                onSelect={setSelectedProject}
+              />
+            ))}
+          </div>
+        </section>
+
+        <SkillSection />
+
+        <section
+          id="contact"
+          className="surface-card scroll-mt-24 space-y-4 rounded-2xl border px-6 py-7 md:px-8"
+        >
+          <h2 className="text-lg font-semibold md:text-xl">Contact</h2>
+          <ContactForm />
+        </section>
+
+        <footer className="border-t border-border/70 pt-8 text-xs text-muted-foreground">
+          <p>
+            {profile.name} / {profile.title} / {profile.location}
+          </p>
+        </footer>
+      </div>
+
+      <ProjectDetailModal
+        project={selectedProject}
+        open={Boolean(selectedProject)}
+        onOpenChange={(open) => {
+          if (!open) setSelectedProject(null);
+        }}
+      />
+    </main>
   );
 }
