@@ -17,4 +17,6 @@ export interface Project {
   highlights: string[];
   imageUrl?: string;
   iconName?: string;
+  /** 公開中のサービス URL（個人開発など） */
+  publicUrl?: string;
 }

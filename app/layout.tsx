@@ -13,9 +13,13 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Bridge SE Portfolio",
+  title: "Shun Fujii — Portfolio",
   description:
-    "技術とビジネスをつなぐブリッジSEの実績を紹介するポートフォリオサイト",
+    "技術の裏付けで提案から納品・運用まで一気通貫で伴走するエンジニアとしての実績を紹介するポートフォリオサイト",
+  robots: {
+    index: false,
+    follow: false,
+  },
 };
 
 export default function RootLayout({

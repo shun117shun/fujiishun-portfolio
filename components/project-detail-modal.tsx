@@ -37,6 +37,19 @@ export function ProjectDetailModal({
           <DialogDescription className="leading-7">
             {project.description}
           </DialogDescription>
+          {project.publicUrl ? (
+            <p className="text-sm">
+              <a
+                href={project.publicUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-medium text-primary underline underline-offset-4 hover:text-primary/90"
+              >
+                {project.publicUrl.replace(/^https?:\/\//, "").replace(/\/$/, "")}
+              </a>
+              <span className="sr-only">（新しいタブで開く）</span>
+            </p>
+          ) : null}
         </DialogHeader>
 
         <div className="grid gap-3 rounded-xl border border-border/70 bg-muted/35 p-4 text-sm">

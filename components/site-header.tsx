@@ -2,8 +2,10 @@ import { ThemeToggle } from "@/components/theme-toggle";
 
 const navItems = [
   { href: "#about", label: "About" },
-  { href: "#projects", label: "Projects" },
-  { href: "#skills", label: "Skills" },
+  { href: "#links", label: "Links" },
+  { href: "#career-narrative", label: "Story" },
+  { href: "#projects", label: "プロジェクト" },
+  { href: "#skills", label: "スキル" },
   { href: "#contact", label: "Contact" },
 ];
 
@@ -12,7 +14,7 @@ export function SiteHeader() {
     <header className="sticky top-0 z-40 border-b border-border/60 bg-background/75 backdrop-blur-md">
       <div className="mx-auto flex h-14 w-full max-w-6xl items-center justify-between px-6 md:px-10">
         <a href="#" className="text-sm font-semibold tracking-wide text-foreground">
-          Bridge SE Portfolio
+          Portfolio
         </a>
 
         <div className="flex items-center gap-2">
